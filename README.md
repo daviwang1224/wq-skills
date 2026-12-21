@@ -36,7 +36,7 @@
 
 目前整理了工程项目配置、需求分析、规格编写、编码测试和项目文档管理等实践。
 
-我把这组技能设计成从需求到交付的几个可组合步骤。需求文档（PRD）说明业务问题和规则，用户故事用于跟踪交付，也关联代码分支和提交，开发规格（SPEC）指导相应代码仓库中的实现与验证。项目可以用 Jira 或约定的文件管理任务。前端、后端和全栈开发规格共用一个入口，按需选择模板。技能只约定必要的边界，具体方案结合项目资料确定。完整设计见[工程技能工作流设计](skills/engineering/engineering-design.md)。
+我把这组技能设计成从需求到交付的几个可组合步骤。需求文档（PRD）说明业务问题和规则，用户故事用于跟踪交付，也关联代码分支和提交，开发规格（SPEC）指导相应代码仓库中的实现与验证。项目可以用 Jira 或约定的文件管理任务。前端、后端和全栈开发规格共用一个入口，按需选择模板。技能只约定必要的边界，具体方案结合项目资料确定。完整设计见[工程技能工作流设计](docs/engineering/setup-engineering-skills.md)。
 
 - [setup-engineering-skills](skills/engineering/setup-engineering-skills/SKILL.md) 初始化本地工程配置、Jira 或 local 工作项模板，并在根目录 `AGENTS.md` 建立配置入口。
 - [domain-modeling](skills/engineering/domain-modeling/SKILL.md) 结合业务场景和代码，维护术语表与架构决策记录（ADR）。
@@ -44,8 +44,7 @@
 - [to-issue](skills/engineering/to-issue/SKILL.md) 根据 PRD 拆分 Epic 和用户故事，按项目配置登记到 Jira 或 local 工作项。
 - [to-spec](skills/engineering/to-spec/SKILL.md) 根据用户故事、PRD 和代码现状编写前端、后端或全栈 SPEC，并按需维护接口契约。
 - [implement](skills/engineering/implement/SKILL.md) 按目标仓库关联的 SPEC 实施代码，在用户故事分支上完成测试、审查和提交。
-- [init-product-docs](skills/engineering/init-product-docs/SKILL.md) 在独立的产品文档仓库中建立管理和技术文档目录。
-- [init-project-docs](skills/engineering/init-project-docs/SKILL.md) 为项目建立标准版或精简版文档结构。
+- [init-docs](skills/engineering/init-docs/SKILL.md) 根据文档是否独立于代码仓库，初始化产品文档或项目文档体系。
 
 ## 组织管理
 
