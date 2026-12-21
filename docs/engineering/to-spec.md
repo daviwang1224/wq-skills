@@ -1,6 +1,6 @@
 # to-spec 技能设计
 
-设计已落实为 [to-spec 技能](to-spec/SKILL.md) 及其参考模板。
+设计已落实为 [to-spec 技能](../../skills/engineering/to-spec/SKILL.md) 及其参考模板。
 
 ## 1. 目标与边界
 
@@ -16,7 +16,7 @@
 
 ### 工程流程
 
-遵循 [工程技能工作流设计](engineering-design.md) 中 PRD、用户故事、SPEC 和接口契约的职责及路径。
+遵循 [工程技能工作流设计](setup-engineering-skills.md) 中 PRD、用户故事、SPEC 和接口契约的职责及路径。
 
 - PRD 记录业务问题、解决思路、功能规则、验证要求和影响范围。
 - 用户故事限定本次可独立验证的交付结果、范围、验收条件和依赖。
@@ -25,7 +25,7 @@
 
 ### to-prd 与 to-issue
 
-沿用 [to-prd](to-prd/SKILL.md) 的业务术语及 PRD 章节关联，沿用 [to-issue](to-issue/SKILL.md) 对用户故事范围、验收条件和依赖的表达。PRD 的业务规则及用户故事的验收条件优先于新写的技术方案。源材料冲突时，先呈现冲突并暂停受影响的规格内容。
+沿用 [to-prd](../../skills/engineering/to-prd/SKILL.md) 的业务术语及 PRD 章节关联，沿用 [to-issue](../../skills/engineering/to-issue/SKILL.md) 对用户故事范围、验收条件和依赖的表达。PRD 的业务规则及用户故事的验收条件优先于新写的技术方案。源材料冲突时，先呈现冲突并暂停受影响的规格内容。
 
 ### Matt Pocock 的 to-tickets
 
