@@ -1,0 +1,3 @@
+interface:
+  display_name: "为 Agent 写文档"
+  short_description: "为 Agent 编写技能、协作指令和参考文档"

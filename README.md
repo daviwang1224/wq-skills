@@ -1,99 +1,77 @@
-# wq-skills
+# WQ Skills
 
-面向 Agent Skills 规格组织的技能仓库，包含需求澄清、评审分析、文档生成、绩效评价和业务协作等场景。
+**一个产品研发管理者的 AI 工作实践。**
 
-本仓库的定位是“技能格式通用”，不是“技能内容通用”。技能可以包含具体业务领域、团队背景、流程规则和个人画像，但文件结构与元数据应尽量遵循通用 Agent Skills 约定，避免写成某一个 Agent 客户端的专属格式。
+我做产品，也带研发团队。这里收录了我在日常工作中使用的 AI Skills。
 
-## 基本结构
+我一直在思考，AI 除了提高工作效率，还能在多大程度上帮助我理解问题、改善判断，以及改进自己的工作方式。
 
-每个技能是一个独立目录，至少包含 `SKILL.md`：
+在这个过程中，我把一些反复使用的方法整理成了技能，也会学习和引入其他人的优秀实践，根据自己的工作需要进行调整。
 
-```text
-skill-name/
-├── SKILL.md          # 必需：技能元数据和执行说明
-├── scripts/          # 可选：可执行脚本
-├── references/       # 可选：按需读取的参考资料
-├── assets/           # 可选：模板、图片、样例等资源
-└── agents/           # 可选：特定客户端的展示元数据
-```
+目前，我主要关注通用能力和软件工程两个方向，同时也在探索 AI 在市场分析和团队管理中的应用。
 
-`SKILL.md` 的 YAML frontmatter 应优先保持为通用字段：
+这些技能会随着我的工作和认识不断更新。欢迎挑选适合你的部分，按照自己的需要使用和修改。
 
-```yaml
----
-name: skill-name
-description: 简要说明技能做什么，以及什么场景下使用。
----
-```
+## 如何使用
 
-## 技能列表
+每个技能都有独立的目录，`SKILL.md` 包含技能说明和使用方法。
 
-当前仓库包含 **17 个技能**。
+选择需要的技能，按照所使用的 AI 助手的安装方式导入完整目录即可。部分技能依赖特定工具、数据源或个人配置，使用前请根据自己的工作环境调整。
 
-### 需求与产品协作
+<a name="技能索引"></a>
 
-| 技能 | 描述 | 主要功能 |
-|------|------|---------|
-| [agent-md-advisor](agent-md-advisor/) | Agent 指令文件顾问 | 审查、诊断、重写或创建 AGENTS.md / CLAUDE.md 等 agent 指令文件 |
-| [steel-man](steel-man/) | 钢人论证与需求澄清 | 通过双向钢人论证和递进追问，帮助用户区分表面问题与真实问题，找到问题本质 |
-| [prd-writer](prd-writer/) | PRD 编写助手 | 引导产品发现对话并生成中文 PRD |
-| [think2do](think2do/) | 谋定而后动 | 讨论问题与决策时，先对齐目标和约束，再比较方案并给出明确推荐 |
-| [in-your-own-words](in-your-own-words/) | 用自己的话复述 | 用自己的话复述理解到的用户目标和想解决的问题，用于确认双方理解一致 |
+## 通用能力
 
-### 评审与分析
+我在不同工作场景中都会用到的一些思考方法和 AI 协作方式。
 
-| 技能 | 描述 | 主要功能 |
-|------|------|---------|
-| [oss-scanner](oss-scanner/) | 开源组件扫描与合规分析 | 扫描依赖并分析许可证合规风险 |
-| [ubiquitous-language](ubiquitous-language/) | 统一语言 | 维护 CONTEXT.md / CONTEXT-MAP.md，统一项目领域术语 |
+- [in-your-own-words](skills/general/in-your-own-words/SKILL.md) 复述目标和问题，确认双方理解一致。
+- [steel-man](skills/general/steel-man/SKILL.md) 检验正反双方的论据，找出可能改变判断的关键因素。
+- [grilling](skills/general/grilling/SKILL.md) 通过逐轮追问，检验想法和计划是否经得起推敲。
+- [think2do](skills/general/think2do/SKILL.md) 澄清目标和约束，比较备选方案并给出建议。
+- [init-wq-agents](skills/general/init-wq-agents/SKILL.md) 将我的默认协作规则写入 `AGENTS.md`，保留已有项目规则。
+- [wq-workflow](skills/general/wq-workflow/SKILL.md) 记录工作进展和未决问题，支持跨会话交接。
+- [wq-retro](skills/general/wq-retro/SKILL.md) 从一次协作中提炼可复用的判断和做法。
 
-### 文档与汇报
+## 软件工程
 
-| 技能 | 描述 | 主要功能 |
-|------|------|---------|
-| [monthly-summary-assistant](monthly-summary-assistant/) | 月度总结助手 | 结合飞书工作日志与个人工作知识，生成月度总结、亮点与问题分析及下月计划 |
-| [dingtalk-worklog](dingtalk-worklog/) | 钉钉个人工作日志 | 按指定日期读取钉钉听记摘要，整理明确属于王晴本人的会议与讨论工作日志 |
-| [reading-marker](reading-marker/) | 阅读标记 | 将长文标记为可复述、可复用、可检查的认知导航 |
-| [sop-creator](sop-creator/) | SOP 创建器 | 将业务流程整理为可执行的标准作业程序 |
-| [my-writing](my-writing/) | 我的写作助手 | 将日常思考、阅读学习所得或零散想法写成观点鲜明、逻辑清楚的中文文章，并区分原作者观点与个人理解 |
-| [my-worklog](my-worklog/) | 我的工作日志 | 将口语化或零散的工作记录整理为一段真实、专业的工作日志 |
+目前整理了工程项目配置、需求分析、规格编写、编码测试和项目文档管理等实践。
 
-### 绩效与评价
+我把这组技能设计成从需求到交付的几个可组合步骤。需求文档（PRD）说明业务问题和规则，用户故事用于跟踪交付，也关联代码分支和提交，开发规格（SPEC）指导相应代码仓库中的实现与验证。项目可以用 Jira 或约定的文件管理任务。前端、后端和全栈开发规格共用一个入口，按需选择模板。技能只约定必要的边界，具体方案结合项目资料确定。完整设计见[工程技能工作流设计](skills/engineering/engineering-design.md)。
 
-| 技能 | 描述 | 主要功能 |
-|------|------|---------|
-| [mom-intern-evaluation](mom-intern-evaluation/) | MOM 实习生绩效考核 | 基于实习生日志生成月度绩效考核报告 |
-| [team-monthly-evaluation](team-monthly-evaluation/) | 团队月度评价 | 基于团队日志生成月度综合评价 |
+- [setup-engineering-skills](skills/engineering/setup-engineering-skills/SKILL.md) 初始化本地工程配置、Jira 或 local 工作项模板，并在根目录 `AGENTS.md` 建立配置入口。
+- [domain-modeling](skills/engineering/domain-modeling/SKILL.md) 结合业务场景和代码，维护术语表与架构决策记录（ADR）。
+- [to-prd](skills/engineering/to-prd/SKILL.md) 根据业务方案和讨论结论编写或修订需求规格说明书（PRD），供评审、开发、任务拆解和验收。
+- [to-issue](skills/engineering/to-issue/SKILL.md) 根据 PRD 拆分 Epic 和用户故事，按项目配置登记到 Jira 或 local 工作项。
+- [to-spec](skills/engineering/to-spec/SKILL.md) 根据用户故事、PRD 和代码现状编写前端、后端或全栈 SPEC，并按需维护接口契约。
+- [implement](skills/engineering/implement/SKILL.md) 按目标仓库关联的 SPEC 实施代码，在用户故事分支上完成测试、审查和提交。
+- [init-product-docs](skills/engineering/init-product-docs/SKILL.md) 在独立的产品文档仓库中建立管理和技术文档目录。
+- [init-project-docs](skills/engineering/init-project-docs/SKILL.md) 为项目建立标准版或精简版文档结构。
 
-### 同事画像
+## 组织管理
 
-| 技能 | 描述 | 主要功能 |
-|------|------|---------|
-| [boss-ning](boss-ning/) | 宁总同事画像 | 以公司总经理视角提供战略经营、资源配置和组织管理判断参考 |
-| [wangqing](wangqing/) | 王晴同事画像 | 以 MOM 与CDAP研发总监视角提供产品研发、流程建设和团队管理参考 |
+主要用于日常工作记录、团队总结、绩效评价和文字表达。
 
-同事画像技能采用复合结构：`SKILL.md` 为默认入口，`work_skill.md` 和 `persona_skill.md` 分别作为工作能力与人格特征入口，具体内容保存在 `work.md` 和 `persona.md`。
+- [wq-worklog](skills/management/wq-worklog/SKILL.md) 将手动记录或钉钉会议纪要整理成每日工作日志。
+- [monthly-summary-assistant](skills/management/monthly-summary-assistant/SKILL.md) 结合飞书日志和工作知识库，撰写月度总结和下月计划。
+- [wq-performance-eval](skills/management/wq-performance-eval/SKILL.md) 根据团队工作日志生成月度评价、成员评分和改进建议。
+- [my-writing](skills/management/my-writing/SKILL.md) 把阅读笔记、个人观点和零散想法整理成中文文章。
 
-## 编写要求
+## 工具与维护
 
-- `SKILL.md` frontmatter 至少包含 `name` 和 `description`。
-- `name` 使用小写字母、数字和连字符。
-- `description` 说明技能功能和触发场景。
-- 具体业务规则可以放在 `SKILL.md`，详细资料优先放入 `references/`。
-- 可重复、确定性的处理逻辑优先放入 `scripts/`。
-- 避免在通用技能说明中绑定某个 Agent 客户端、插件市场或本地安装方式。
-- 特定客户端的展示配置可以放入独立目录，不应成为技能运行的唯一入口。
+日常工作和维护这个技能库时用到的一些辅助工具。
 
-## 维护指南
+- [reading-marker](skills/tooling/reading-marker/SKILL.md) 标记长文中的关键内容，方便复述和摘录。
+- [oss-scanner](skills/tooling/oss-scanner/SKILL.md) 检查 Maven、Gradle 和 npm 依赖的开源许可证风险。
+- [writing-for-agents](skills/tooling/writing-for-agents/SKILL.md) 编写供 AI 使用的技能说明、协作指令和参考文档。
+- [skill-import](skills/tooling/skill-import/SKILL.md) 从 GitHub 或本地引入技能，翻译英文内容并登记来源。
+- [skill-update](skills/tooling/skill-update/SKILL.md) 对比上游版本与本地修改，提出更新建议并按授权修订。
 
-维护和新增技能时，应遵循当前工作区生效的 `AGENTS.md` 指令及本 README 中的编写要求。
+## 来源与致谢
 
-## 相关资源
+感谢 Matt Pocock 公开分享他的工程实践。这个仓库中的部分技能来自他的技能库。
 
-- [Agent Skills 规范](https://agentskills.io/specification)
-- [Agent Skills 网站](https://agentskills.io)
+[Matt Pocock's Skills](https://github.com/mattpocock/skills) · [外部技能来源记录](skills/tooling/imports.md)
 
 ## 许可证
 
 MIT License
-

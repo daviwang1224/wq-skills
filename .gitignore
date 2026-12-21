@@ -33,4 +33,5 @@ build/
 *.tmp
 *.bak
 *.log
+.workbuddy/
 .claude/
