@@ -29,7 +29,6 @@
 - [grilling](skills/general/grilling/SKILL.md) 通过逐轮追问，检验想法和计划是否经得起推敲。
 - [think2do](skills/general/think2do/SKILL.md) 澄清目标和约束，比较备选方案并给出建议。
 - [init-wq-agents](skills/general/init-wq-agents/SKILL.md) 将我的默认协作规则写入 `AGENTS.md`，保留已有项目规则。
-- [wq-workflow](skills/general/wq-workflow/SKILL.md) 记录工作进展和未决问题，支持跨会话交接。
 - [wq-retro](skills/general/wq-retro/SKILL.md) 从一次协作中提炼可复用的判断和做法。
 
 ## 软件工程
