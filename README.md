@@ -28,8 +28,8 @@
 - [steel-man](skills/general/steel-man/SKILL.md) 检验正反双方的论据，找出可能改变判断的关键因素。
 - [grilling](skills/general/grilling/SKILL.md) 通过逐轮追问，检验想法和计划是否经得起推敲。
 - [think2do](skills/general/think2do/SKILL.md) 澄清目标和约束，比较备选方案并给出建议。
-- [init-wq-agents](skills/general/init-wq-agents/SKILL.md) 将我的默认协作规则写入 `AGENTS.md`，保留已有项目规则。
-- [wq-retro](skills/general/wq-retro/SKILL.md) 从一次协作中提炼可复用的判断和做法。
+- [revisit-chats](skills/general/revisit-chats/SKILL.md) 回看历史对话，发现值得保留的认识和当时没想透的问题。
+- [keep-this](skills/general/keep-this/SKILL.md) 把我认可的回答或共同梳理的思考原文保存到 `wq-work-wiki` 的 `2-thinking`。
 
 ## 软件工程
 
@@ -185,22 +185,19 @@ Matt 把这两条要求都用在同一个 Ticket 上。结合我们的前后端�
 
 ## 组织管理
 
-主要用于日常工作记录、团队总结、绩效评价和文字表达。
+主要用于日常工作记录、团队总结和绩效评价。
 
-- [wq-worklog](skills/management/wq-worklog/SKILL.md) 将手动记录或钉钉会议纪要整理成每日工作日志。
-- [monthly-summary-assistant](skills/management/monthly-summary-assistant/SKILL.md) 结合飞书日志和工作知识库，撰写月度总结和下月计划。
-- [wq-performance-eval](skills/management/wq-performance-eval/SKILL.md) 根据团队工作日志生成月度评价、成员评分和改进建议。
-- [my-writing](skills/management/my-writing/SKILL.md) 把阅读笔记、个人观点和零散想法整理成中文文章。
+- [daily-worklog](skills/management/daily-worklog/SKILL.md) 将手动记录或钉钉会议纪要整理成每日工作日志。
+- [monthly-summary](skills/management/monthly-summary/SKILL.md) 结合飞书日志和工作知识库，撰写月度总结和下月计划。
+- [monthly-appraisal](skills/management/monthly-appraisal/SKILL.md) 根据团队工作日志评价团队与成员的月度表现，给出绩效评分和改进建议。
 
 ## 工具与维护
 
-日常工作和维护这个技能库时用到的一些辅助工具。
+引入外部技能后，我会根据自己的工作需要调整。上游有更新时，我会先了解原作者改了什么，再决定哪些改动值得采纳。
 
-- [reading-marker](skills/tooling/reading-marker/SKILL.md) 标记长文中的关键内容，方便复述和摘录。
-- [oss-scanner](skills/tooling/oss-scanner/SKILL.md) 检查 Maven、Gradle 和 npm 依赖的开源许可证风险。
 - [writing-for-agents](skills/tooling/writing-for-agents/SKILL.md) 编写供 AI 使用的技能说明、协作指令和参考文档。
 - [skill-import](skills/tooling/skill-import/SKILL.md) 从 GitHub 或本地引入技能，翻译英文内容并登记来源。
-- [skill-update](skills/tooling/skill-update/SKILL.md) 对比上游版本与本地修改，提出更新建议并按授权修订。
+- [skill-update](skills/tooling/skill-update/SKILL.md) 比较上游前后版本，结合本地改造提出采纳建议，并按需更新。
 
 ## 来源与致谢
 

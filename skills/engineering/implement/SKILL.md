@@ -9,8 +9,8 @@ disable-model-invocation: true
 ## 1. 确认用户故事与 SPEC
 
 1. 读取当前仓库及目标仓库的 `AGENTS.md`，遵循项目指令和提交约定。
-2. 读取 `.engineering-skills/project.md` 和 `.engineering-skills/issue-tracker.md`，按配置定位工作项和规格文档。用户提供 SPEC 路径时，核对其 Parent 和目标仓库。
-3. 读取完整用户故事及其对应目标仓库的 SPEC、接口契约和相关工作项信息。一个故事可有前端及后端 SPEC，也可只有一份全栈 SPEC。跨仓库交付时，每次运行只处理当前目标仓库关联的 SPEC。
+2. 直接读取用户指定的 SPEC，核对其 Parent 和目标仓库。需要查找 SPEC 或接口契约时，读取目标仓库的 `.engineering-skills/context.md`。
+3. 按目标仓库的 `.engineering-skills/issue-tracker.md` 查阅完整用户故事。缺少该文件时提示用户运行 `setup-engineering-skills`。核对该故事在目标仓库的全部 SPEC 及相关接口契约，跨仓库交付时只实现目标仓库的部分。
 4. 确认用户故事编号、SPEC 关联和目标仓库一致。故事或 SPEC 无法唯一定位、SPEC 缺失，或故事验收与 SPEC 冲突时，说明问题并暂停受影响的实现。
 
 开始编码前说明用户故事标题与编号、目标仓库和本次实施的 SPEC，便于核对管理工作项和实现范围。

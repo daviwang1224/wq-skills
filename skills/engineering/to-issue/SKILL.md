@@ -4,14 +4,14 @@ description: 根据 PRD 拆分 Epic 和用户故事，生成可审核的工作�
 disable-model-invocation: true
 ---
 
-用户主动调用后，根据完整 PRD 拆分 Epic 和用户故事。工作项系统、字段、操作方式和内容格式均以 `.engineering-skills/issue-tracker.md` 为准。先只读核对并展示完整方案，用户明确确认前不执行任何写入。
+用户主动调用后，根据完整 PRD 拆分 Epic 和用户故事。先只读核对并展示完整方案，用户明确确认前不执行任何写入。
 
 ## 读取输入
 
-1. 读取 `.engineering-skills/project.md` 和 `.engineering-skills/issue-tracker.md`。确认项目只配置了一种工作项后端、工作项操作方法和 PRD 位置。
+1. 优先使用用户指定的 PRD。需要查找文档时，通过当前仓库的 `.engineering-skills/context.md` 定位。
 2. 读取 PRD 全文。按项目需求编号规范，从 PRD 文件名前缀读取已分配的需求编号。检查编号、文件名和项目规范一致，不要求 PRD 正文重复编号。编号缺失、文件名无法解析或规范冲突时，先向用户确认。
 3. 读取 PRD 修订版本、来源、业务问题与解决思路、功能规则、验证要求、影响范围和范围外事项。分享链接有则使用，没有不阻止流程。
-4. 配置或资料无法访问时，说明缺项和影响。未在工作项配置中明确的字段、格式和操作方式不自行猜测。
+4. 查询或登记工作项前，读取 `.engineering-skills/issue-tracker.md`，核实所需字段和操作方式。配置文件缺失时提示用户运行 `setup-engineering-skills`。缺少必要配置时可先拟定拆分草稿，待补齐后再核对和登记。
 
 ## 核对与拆分
 

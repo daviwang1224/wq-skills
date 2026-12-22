@@ -1,9 +1,9 @@
 ---
-name: wq-performance-eval
+name: monthly-appraisal
 description: "自动化生成团队月度综合评价。工作流程：(1)运行clean_work_log.py清洗txt工作日志并生成JSON；(2)运行init_report.py生成评价模板；(3)基于四维度评分标准完成团队和成员评价。当用户提供txt格式工作日志并要求生成月度评价、分析团队表现、或需要绩效评估建议时使用。"
 ---
 
-# 团队月度评价
+# 月度绩效评价
 
 自动化生成专业的团队月度综合评价，包括数据清洗、统计分析、绩效评估和评价报告生成。
 

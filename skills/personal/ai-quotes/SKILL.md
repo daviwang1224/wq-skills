@@ -1,5 +1,5 @@
 ---
-name: ai-quote-curator
+name: ai-quotes
 description: 联网检索 AI 领域真实人物发言，筛选值得思考的金句，附原文和可靠出处供选择。
 ---
 
