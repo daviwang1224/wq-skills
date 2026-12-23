@@ -28,6 +28,7 @@
 - [steel-man](skills/general/steel-man/SKILL.md) 检验正反双方的论据，找出可能改变判断的关键因素。
 - [grilling](skills/general/grilling/SKILL.md) 通过逐轮追问，检验想法和计划是否经得起推敲。
 - [think2do](skills/general/think2do/SKILL.md) 澄清目标和约束，比较备选方案并给出建议。
+- [handoff](skills/general/handoff/SKILL.md) 将当前对话整理成交接文档，方便另一个 Agent 接手工作。
 - [revisit-chats](skills/general/revisit-chats/SKILL.md) 回看历史对话，发现值得保留的认识和当时没想透的问题。
 - [keep-this](skills/general/keep-this/SKILL.md) 把我认可的回答或共同梳理的思考原文保存到 `wq-work-wiki` 的 `2-thinking`。
 

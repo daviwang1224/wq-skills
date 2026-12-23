@@ -7,6 +7,7 @@
 | grilling | `D:\5_github\agent-skills\mattpocock\skills\skills\productivity\grilling\SKILL.md` | `skills/general/grilling/` | 2026-12-12 | `26fa27ad68141638ee4bc87a99b37dbca79a13da` |
 | domain-modeling | `D:\5_github\agent-skills\mattpocock\skills\skills\engineering\domain-modeling\SKILL.md` | `skills/engineering/domain-modeling/` | 2026-12-13 | `26fa27ad68141638ee4bc87a99b37dbca79a13da` |
 | writing-for-agents | `D:\5_github\agent-skills\mattpocock\skills\skills\productivity\writing-for-agents\SKILL.md` | `skills/tooling/writing-for-agents/` | 2026-12-13 | `26fa27ad68141638ee4bc87a99b37dbca79a13da` |
+| handoff | `D:\5_github\agent-skills\mattpocock\skills\skills\productivity\handoff\SKILL.md` | `skills/general/handoff/` | 2026-12-14 | `26fa27ad68141638ee4bc87a99b37dbca79a13da` |
 
 ## 填写规则
 
